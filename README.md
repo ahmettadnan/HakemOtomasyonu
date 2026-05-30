@@ -21,8 +21,7 @@ HakemOtomasyonu/
 │   ├── UI/    → WinForms ekranları (FrmAna, FrmHakemler, ...)
 │   ├── App.config (bağlantı dizesi burada)
 │   └── HakemOtomasyonu.csproj
-├── Veritabani.sql               → Tüm şema + SP + trigger + fonksiyon + örnek veriler (tek dosya)
-└── _screens/                    → Form ekran görüntüleri
+└── Veritabani.sql               → Tüm şema + SP + trigger + fonksiyon + örnek veriler (tek dosya)
 ```
 
 ## Kurulum
